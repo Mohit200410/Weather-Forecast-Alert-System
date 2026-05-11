@@ -1,0 +1,9 @@
+metric,value
+total_weather_records,720.0
+total_alerts,1304.0
+unique_cities,10.0
+avg_temperature_c,35.64
+max_temperature_c,46.94
+avg_humidity_percent,70.66
+avg_wind_speed_ms,12.49
+total_rainfall_mm,28040.69

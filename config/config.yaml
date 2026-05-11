@@ -1,0 +1,54 @@
+# ==========================================
+# Weather Forecast & Alert Application
+# Global Configuration File
+# ==========================================
+
+project:
+  name: "Weather Forecast & Alert Application"
+  version: "1.0.0"
+  environment: "development"
+
+database:
+  db_path: "db/weather_alerts.db"
+
+logging:
+  log_file: "outputs/weather_app.log"
+  log_level: "INFO"
+
+data:
+  raw_data_path: "data/raw/synthetic_weather.csv"
+  cleaned_data_path: "data/processed/cleaned_weather.csv"
+  forecast_summary_path: "data/processed/forecast_summary.csv"
+
+scheduler:
+  refresh_interval_minutes: 30
+
+dashboard:
+  default_city: "Kolkata"
+  refresh_rate_seconds: 60
+
+alerts:
+  temperature_threshold_c: 40
+  humidity_threshold_percent: 90
+  wind_speed_threshold_ms: 15
+  rain_probability_threshold_percent: 70
+  uv_index_threshold: 8
+
+visualization:
+  chart_theme: "plotly_dark"
+  default_chart_height: 450
+  default_chart_width: 900
+
+reporting:
+  export_csv: true
+  export_excel: true
+  reports_output_dir: "outputs/reports"
+
+simulation:
+  records_per_city: 72
+  forecast_days: 3
+  random_seed: 42
+
+api:
+  host: "127.0.0.1"
+  port: 8000

@@ -1,0 +1,11 @@
+city,state,country,latitude,longitude,timezone,climate_type
+Kolkata,West Bengal,India,22.5726,88.3639,Asia/Kolkata,Tropical Wet-Dry
+Delhi,Delhi,India,28.6139,77.209,Asia/Kolkata,Semi-Arid
+Mumbai,Maharashtra,India,19.076,72.8777,Asia/Kolkata,Tropical Wet
+Chennai,Tamil Nadu,India,13.0827,80.2707,Asia/Kolkata,Tropical Wet-Dry
+Bangalore,Karnataka,India,12.9716,77.5946,Asia/Kolkata,Tropical Savanna
+Hyderabad,Telangana,India,17.385,78.4867,Asia/Kolkata,Semi-Arid
+Pune,Maharashtra,India,18.5204,73.8567,Asia/Kolkata,Tropical Wet-Dry
+Ahmedabad,Gujarat,India,23.0225,72.5714,Asia/Kolkata,Hot Semi-Arid
+Jaipur,Rajasthan,India,26.9124,75.7873,Asia/Kolkata,Hot Semi-Arid
+Lucknow,Uttar Pradesh,India,26.8467,80.9462,Asia/Kolkata,Humid Subtropical

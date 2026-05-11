@@ -1,0 +1,11 @@
+alert_type,severity,count
+Heat Alert,Critical,99
+Heat Alert,Warning,131
+Humidity Alert,Critical,49
+Humidity Alert,Warning,143
+Rain Alert,Critical,119
+Rain Alert,Warning,214
+UV Alert,Critical,69
+UV Alert,Warning,191
+Wind Alert,Critical,76
+Wind Alert,Warning,213
